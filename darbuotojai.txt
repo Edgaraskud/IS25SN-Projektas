@@ -1,0 +1,16 @@
+11;Monika;Operatore;110;160;1
+5;Ieva;Operatore;120;160;1
+66;Edgaras;Vadovo pavaduotojas;120;160;1
+15;Simona;Operatore;122;160;1
+9;Laura;Operatore;126;160;1
+1;Jonas;Operatorius;132;160;1
+8;Paulius;Operatorius;140;160;1
+14;Andrius;Operatorius;145;160;1
+3;Mantas;Vadovo pavaduotojas;148;160;1
+6;Karolis;Operatorius;152;160;1
+10;Darius;Vadovo pavaduotojas;154;160;1
+13;Egle;Operatore;157;160;0
+12;Rokas;Operatorius;159;160;1
+2;Asta;Operatore;160;160;0
+7;Greta;Operatore;160;160;0
+77;Loreta;Vadovo Pavad;120;160;1
